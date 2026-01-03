@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Foodie App Registration</title>
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/128/3063/3063829.png">
+<link rel="stylesheet" href="assets.css">
+</head>
+<body>
+<div class="form-container">
+        <h2>Registration Form</h2>
+
+        <form action="callregister" method="post">
+
+            <label>Username</label>
+            <input type="text" name="username" placeholder="Enter username" required>
+
+            <label>Email</label>
+            <input type="email" name="email" placeholder="Enter email" required>
+
+            <label>Create Password</label>
+            <input type="password" name="password" placeholder="Enter password" required>
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="Enter phone number" required>
+
+            <label>Address</label>
+            <textarea name="address" placeholder="Enter your address" required></textarea>
+
+            <label>Role</label>
+            <select name="role" required>
+                <option value="">Select role</option>
+                <option value="user">User</option>
+                <option value="admin">Admin</option>
+            </select>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>

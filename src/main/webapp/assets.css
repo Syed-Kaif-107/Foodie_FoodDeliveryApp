@@ -1,0 +1,311 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; /* Prevents scrollbars from floating icons */
+    
+    /* Background Image with Dark Overlay */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    
+}
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px; /* optional padding */
+    font-family: 'Outfit', sans-serif;
+
+    /* Background */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    /* Enable scrolling */
+    overflow-y: auto;
+
+    /* Use normal flow instead of centering vertically */
+    display: block;
+}
+
+/* Glassmorphism Card */
+.form-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 420px;
+    z-index: 10;
+    animation: fadeIn 1s ease-in-out;
+}
+
+h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* Form Layout Styling */
+form {
+    display: grid;
+    gap: 15px;
+}
+
+label {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 13px;
+    margin-bottom: -10px; /* Brings label closer to input */
+    padding-left: 5px;
+}
+
+input, textarea, select {
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    padding: 12px 15px;
+    border-radius: 50px; /* Pill shape like the image */
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea {
+    border-radius: 15px;
+    height: 80px;
+    resize: none;
+}
+
+/* Register Button Styling */
+button {
+    margin-top: 10px;
+    padding: 14px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #ff9933, #ff5e62);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 94, 98, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 94, 98, 0.6);
+}
+
+/* --- Floating Graphics Animation --- */
+.floating-food {
+    position: absolute;
+    font-size: 40px;
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.3));
+    user-select: none;
+    z-index: 1;
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(10deg); }
+}
+
+/* Positioning specific icons */
+.floating-food:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+.floating-food:nth-child(2) { top: 20%; right: 15%; animation-delay: 1s; }
+.floating-food:nth-child(3) { bottom: 15%; left: 12%; animation-delay: 2s; }
+.floating-food:nth-child(4) { bottom: 10%; right: 10%; animation-delay: 3s; }
+.floating-food:nth-child(5) { top: 50%; left: 5%; animation-delay: 4s; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    /* Using the same background for brand consistency */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Glassmorphism Container */
+.login-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 50px 40px;
+    border-radius: 30px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    max-width: 400px;
+    z-index: 10;
+    animation: slideUp 0.8s ease-out;
+    text-align: center;
+}
+
+h2 {
+    color: #fff;
+    font-size: 32px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    margin: 0 0 8px 15px;
+}
+
+input {
+    background: rgba(255, 255, 255, 0.95);
+    border: none;
+    padding: 15px 20px;
+    border-radius: 50px; /* Modern pill shape */
+    margin-bottom: 25px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+/* Login Button */
+button {
+    background: linear-gradient(45deg, #ff9933, #ff5e62);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+    box-shadow: 0 10px 20px rgba(255, 94, 98, 0.3);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(255, 94, 98, 0.5);
+    filter: brightness(1.1);
+}
+
+/* Registration Link Styling */
+.register-link {
+    margin-top: 25px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+}
+/* Update your assets.css with this for a better experience */
+.form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.register-link a {
+    color: #ff9933;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.register-link a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Floating Animations */
+.floating-food {
+    position: absolute;
+    font-size: 45px;
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.5));
+    animation: float 6s ease-in-out infinite;
+    z-index: 1;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-30px) rotate(15deg); }
+}
+
+   
+
+/* Ensure the container doesn't get squeezed */
+.form-container {
+    margin: auto; /* Centers the card when there is extra space */
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 40px;
+    border-radius: 25px;
+    width: 100%;
+    max-width: 420px;
+    z-index: 10;
+}
+
+
+.form-container {
+    max-width: 400px;
+    margin: 0 auto;
+    /* Remove any 'height: 100%' or 'overflow: hidden' here */
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Icon Positions */
+.floating-food:nth-child(1) { top: 15%; left: 10%; }
+.floating-food:nth-child(2) { top: 10%; right: 10%; animation-delay: 1s; }
+.floating-food:nth-child(3) { bottom: 15%; left: 15%; animation-delay: 2s; }
+.floating-food:nth-child(4) { bottom: 20%; right: 12%; animation-delay: 3s; } 
